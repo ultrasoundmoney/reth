@@ -61,9 +61,9 @@ pub mod servers {
         trace::TraceApiServer,
         txpool::TxPoolApiServer,
         validation::{
-            BlockSubmissionValidationApiServer, BuilderBlockValidationRequestV3,
-            BuilderBlockValidationRequestV4, BuilderBlockValidationRequestV5,
-            BuilderBlockValidationRequestV6, TransactionFilter,
+            AdjustmentData, AdjustmentDataRequest, BlockSubmissionValidationApiServer,
+            BuilderBlockValidationRequestV3, BuilderBlockValidationRequestV4,
+            BuilderBlockValidationRequestV5, BuilderBlockValidationRequestV6, TransactionFilter,
         },
         web3::Web3ApiServer,
     };
