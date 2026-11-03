@@ -60,7 +60,11 @@ pub mod servers {
         testing::TestingApiServer,
         trace::TraceApiServer,
         txpool::TxPoolApiServer,
-        validation::BlockSubmissionValidationApiServer,
+        validation::{
+            BlockSubmissionValidationApiServer, BuilderBlockValidationRequestV3,
+            BuilderBlockValidationRequestV4, BuilderBlockValidationRequestV5,
+            BuilderBlockValidationRequestV6, TransactionFilter,
+        },
         web3::Web3ApiServer,
     };
     pub use reth_rpc_eth_api::{
