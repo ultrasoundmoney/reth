@@ -131,7 +131,8 @@ impl RethRpcServerConfig for RpcServerArgs {
 
     fn flashbots_config(&self) -> ValidationApiConfig {
         ValidationApiConfig {
-            disallow: self.builder_disallow.clone().unwrap_or_default(),
+            // the disallow list is fetched from `builder.disallow-url` during node launch.
+            disallow: Default::default(),
             // the proof window defaults to 0, which would reject any submission whose parent is
             // behind the tip, so it can only widen the default window
             validation_window: self
